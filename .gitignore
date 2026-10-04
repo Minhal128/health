@@ -27,13 +27,10 @@ cypress/videos/
 *~
 
 # Local environment files / secrets
-.env
-.env.local
 .env.*.local
 
 # IDE / editor state
 /.idea/
-/.vscode/
 *.code-workspace
 
 # Operating-system files
@@ -52,3 +49,4 @@ Thumbs.db
 # Production frontend bundles are intentionally tracked so a fresh clone can run
 # without requiring a frontend build. Therefore do NOT ignore /js/, /css/, or any
 # other directory that is your actual production bundle output (for example /dist/).
+config.bat
